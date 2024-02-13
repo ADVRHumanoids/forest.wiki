@@ -1,4 +1,5 @@
-# Forest Commands
+# Command line interface
+Forest's CLI is divided into four main *verbs*, i.e. `init`, `add-recipes`, `grow` and `cut`.
 
 - init
 - add-recipes

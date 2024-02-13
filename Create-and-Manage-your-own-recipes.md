@@ -1,6 +1,4 @@
-# Create and manage your own recipes
-
-## Collection of Recipes
+# Collection of Recipes
 
 A collection of recipes is simply a folder that contains a subfolder called recipes as show below.
 
@@ -34,7 +32,7 @@ your_forest_ws
 
 For easier management of your collection of recipes it is suggested to convert them into a git repository. Furthermore, if the repository is hosted somewhere in the remote universe (Github, Gitlab, ...), you can add your collection of recipes to your forest workspace using the [```forest add-recipes```](add link to add-recipes command) command. As a reference you can check [multidof_recipes](https://github.com/ADVRHumanoids/multidof_recipes): a collection of recipes used by the [Humanoid and Human Centered Mechatronics](https://hhcm.iit.it/) team at the Italian Institute of Technology.
 
-## Recipe Structure
+# Recipe Structure
 
 Recipes are yaml files that contains instructions on how to fetch (and build) a package and its dependecies, if any.
 
@@ -84,7 +82,7 @@ clone:
   proto: http   # optional (default: ssh), specify a protocol to use when fetching from remote 
 ```
 
-### deb
+## deb
 
 ```yaml
 clone:
@@ -130,7 +128,7 @@ build:
     - <bash>
 ```
 
-### (optional): pre_build and post_build sections
+## (optional): pre_build and post_build sections
 ```yaml
 pre_build:
     - <bash> 
