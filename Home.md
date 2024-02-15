@@ -23,7 +23,7 @@ Optional arguments are surrounded by [square brackets].
 
  # What's Next ?
  - [Create and manage your own recipes](https://github.com/ADVRHumanoids/forest/wiki/Create-and-Manage-your-own-recipes)
- - Forest commands
+ - [Forest commands](https://github.com/ADVRHumanoids/forest/wiki/Forest-Commands)
     - init
     - add-recipes
     - grow

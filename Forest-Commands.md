@@ -69,13 +69,16 @@ options:
                         to be used with care, as exposing your password might be harmful!
   --verbose, -v         print additional information
 ```
+### Fetch policy
+If a source package already exists in the source directory it is not cloned again by `forest grow` command. The rationale being not to overwrite modifications to sources after they were cloned the first time.
 
 ### -m (--mode)
 
 Inside recipes there might be conditional sections for fetching, building and specifying dependencies. Ususally the corresponding section key ends in `_if` (see [Create and manage your own recipes](https://github.com/ADVRHumanoids/forest/wiki/Create-and-Manage-your-own-recipes)). The `-m` allows to enable one or more of those section by specifying the corresponding mode.
 
-For example, if the following recipes is calle example.yaml:
+For example: 
 
+example.yaml
 ```yaml
 clone:
   type: git
@@ -87,9 +90,6 @@ clone:
 ```
 
 `forest grow example -m stable` will clone tag v1.0 while `forest grow example -m devel` will clone tag v1.3 
-
-### Fetch policy
-If a source package already exists in the source directory it is not cloned again by `forest grow` command. The rationale being not to overwrite modifications to sources after they were cloned the first time.
 
 ### --config flag (advanced)
 
